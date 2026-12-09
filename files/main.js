@@ -81,6 +81,20 @@
     });
   });
 
+  // Skills Chart Category Filter (All / Engineering & AI / Science & Lab)
+  const chartFilters = document.querySelectorAll('[data-chart-filter]');
+  const chartRows = document.querySelectorAll('[data-chart-cat]');
+  chartFilters.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const cat = btn.dataset.chartFilter;
+      chartFilters.forEach((b) => b.classList.toggle('active', b === btn));
+      chartRows.forEach((row) => {
+        const show = cat === 'all' || row.dataset.chartCat === cat;
+        row.classList.toggle('hidden', !show);
+      });
+    });
+  });
+
   // ==========================================================
   // 3. PROJECT PORTFOLIO FILTERS & INTERACTIVE PREVIEWS
   // ==========================================================

@@ -947,6 +947,142 @@ p:last-child {
 }
 
 /* ===========================
+   SKILLS CHARTS (RADAR + BARS)
+=========================== */
+.skills-charts-grid {
+  margin-top: 2.2rem;
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.25fr);
+  gap: 1.4rem;
+  align-items: stretch;
+}
+
+.chart-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.chart-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.chart-header h3 {
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.radar-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 0;
+}
+
+.radar-svg {
+  width: min(360px, 100%);
+  height: auto;
+  overflow: visible;
+}
+
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.2rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--mute);
+}
+
+.legend-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.legend-dot i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.skill-bars {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.skill-bar-row {
+  display: grid;
+  gap: 0.34rem;
+}
+
+.skill-bar-row.hidden {
+  display: none;
+}
+
+.skill-bar-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+}
+
+.skill-bar-name {
+  font-weight: 500;
+  color: var(--bone);
+}
+
+.skill-bar-stage {
+  font-family: var(--mono);
+  font-size: 0.71rem;
+  color: var(--mute);
+}
+
+.skill-bar-track {
+  height: 9px;
+  border-radius: 999px;
+  background: rgba(237, 232, 220, 0.08);
+  overflow: hidden;
+  border: 1px solid rgba(237, 232, 220, 0.06);
+}
+
+.skill-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.skill-bar-fill.implemented {
+  background: linear-gradient(90deg, #2b8a66, var(--leaf));
+}
+
+.skill-bar-fill.scientific {
+  background: linear-gradient(90deg, #9a6d25, var(--lamp));
+}
+
+.skill-bar-fill.learning {
+  background: linear-gradient(90deg, #277d99, var(--cyan));
+}
+
+@media (max-width: 1040px) {
+  .skills-charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===========================
    AI AGENT & MCP ARCHITECTURE
 =========================== */
 .arch-shell {

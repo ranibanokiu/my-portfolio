@@ -140,6 +140,47 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1.1rem;
     }
+    .cv-chart {
+      margin-top: 0.75rem;
+      display: grid;
+      gap: 0.55rem;
+    }
+    .cv-bar-row {
+      display: grid;
+      gap: 0.18rem;
+    }
+    .cv-bar-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.84rem;
+    }
+    .cv-bar-meta strong {
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .cv-bar-meta span {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+    .cv-bar-track {
+      height: 7px;
+      border-radius: 999px;
+      background: #e6ece8;
+      overflow: hidden;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .cv-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .cv-bar-fill.impl { background: #1d5c46; }
+    .cv-bar-fill.sci { background: #9a6d25; }
+    .cv-bar-fill.learn { background: #277d99; }
     .note {
       margin-top: 1.4rem;
       padding: 0.75rem 0.95rem;
@@ -214,7 +255,7 @@
     </section>
 
     <section>
-      <h2>Technical Skills (Honest Proficiency Separation)</h2>
+      <h2>Technical &amp; Scientific Skills Chart</h2>
       <div class="two-col">
         <div>
           <h3>Implemented in Projects</h3>
@@ -233,6 +274,33 @@
             <li>LLM Integrations, Tool Calling &amp; Tokenization</li>
             <li>Docker &amp; Containerized Deployment</li>
           </ul>
+        </div>
+      </div>
+
+      <div class="cv-chart" aria-label="Visual skills readiness chart">
+        <div class="cv-bar-row">
+          <div class="cv-bar-meta"><strong>Plant Sciences, Botany, Pathology, Soil &amp; Molecular Biology</strong><span>MS Foundation</span></div>
+          <div class="cv-bar-track"><div class="cv-bar-fill sci" style="width: 85%;"></div></div>
+        </div>
+        <div class="cv-bar-row">
+          <div class="cv-bar-meta"><strong>Python, FastAPI &amp; REST APIs</strong><span>Implemented</span></div>
+          <div class="cv-bar-track"><div class="cv-bar-fill impl" style="width: 76%;"></div></div>
+        </div>
+        <div class="cv-bar-row">
+          <div class="cv-bar-meta"><strong>SQL, PostgreSQL &amp; Database Integration</strong><span>Implemented</span></div>
+          <div class="cv-bar-track"><div class="cv-bar-fill impl" style="width: 74%;"></div></div>
+        </div>
+        <div class="cv-bar-row">
+          <div class="cv-bar-meta"><strong>HTML, CSS, JavaScript &amp; Git / GitHub</strong><span>Implemented</span></div>
+          <div class="cv-bar-track"><div class="cv-bar-fill impl" style="width: 75%;"></div></div>
+        </div>
+        <div class="cv-bar-row">
+          <div class="cv-bar-meta"><strong>Prompt Engineering &amp; AI-Assisted Development</strong><span>Applied</span></div>
+          <div class="cv-bar-track"><div class="cv-bar-fill impl" style="width: 70%;"></div></div>
+        </div>
+        <div class="cv-bar-row">
+          <div class="cv-bar-meta"><strong>AI Agents, MCP, Firecrawl, Tool Calling, Tokenization &amp; Docker</strong><span>Learning / Exploring</span></div>
+          <div class="cv-bar-track"><div class="cv-bar-fill learn" style="width: 48%;"></div></div>
         </div>
       </div>
     </section>

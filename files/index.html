@@ -515,6 +515,157 @@
             <p class="tech-desc">Studying how LLMs tokenize text, manage context budgets, and optimize prompt efficiency.</p>
           </div>
         </div>
+
+        <!-- Visual Skills Charts (Radar + Stage Bars) -->
+        <div class="skills-charts-grid reveal">
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3>Interdisciplinary Capability Radar</h3>
+              <span class="badge neutral">Balanced Profile</span>
+            </div>
+            <p style="font-size:0.86rem; color:var(--mute); margin:0;">
+              Visualizing how Plant Sciences research foundations pair with backend engineering, databases, and emerging AI agent tooling.
+            </p>
+            <div class="radar-wrap">
+              <svg class="radar-svg" viewBox="0 0 340 300" role="img" aria-label="Radar chart showing capability across Plant Sciences, Backend APIs, Databases, Frontend Web, Prompt Engineering, and AI Agents &amp; MCP">
+                <!-- Concentric hexagonal grid rings (center 170, 150, radius 95) -->
+                <polygon points="170,55 252,102 252,198 170,245 88,198 88,102" fill="none" stroke="rgba(237,232,220,0.12)" stroke-width="1" />
+                <polygon points="170,79 232,114 232,186 170,221 108,186 108,114" fill="none" stroke="rgba(237,232,220,0.10)" stroke-width="1" />
+                <polygon points="170,103 211,126 211,174 170,197 129,174 129,126" fill="none" stroke="rgba(237,232,220,0.08)" stroke-width="1" />
+                <polygon points="170,126 191,138 191,162 170,174 149,162 149,138" fill="none" stroke="rgba(237,232,220,0.07)" stroke-width="1" />
+
+                <!-- Axis spokes -->
+                <line x1="170" y1="150" x2="170" y2="55" stroke="rgba(237,232,220,0.12)" />
+                <line x1="170" y1="150" x2="252" y2="102" stroke="rgba(237,232,220,0.12)" />
+                <line x1="170" y1="150" x2="252" y2="198" stroke="rgba(237,232,220,0.12)" />
+                <line x1="170" y1="150" x2="170" y2="245" stroke="rgba(237,232,220,0.12)" />
+                <line x1="170" y1="150" x2="88" y2="198" stroke="rgba(237,232,220,0.12)" />
+                <line x1="170" y1="150" x2="88" y2="102" stroke="rgba(237,232,220,0.12)" />
+
+                <!-- Honest Capability Polygon:
+                     Top (Plant Sciences/MS): 85% -> (170, 69)
+                     Top-Right (Backend/FastAPI): 75% -> (232, 114)
+                     Bottom-Right (SQL/PostgreSQL): 74% -> (231, 185)
+                     Bottom (Frontend HTML/CSS/JS): 72% -> (170, 218)
+                     Bottom-Left (Prompting/AI Dev): 68% -> (114, 182)
+                     Top-Left (MCP/Agents/Docker - Learning): 48% -> (131, 127) -->
+                <polygon points="170,69 232,114 231,185 170,218 114,182 131,127"
+                         fill="rgba(82, 196, 152, 0.20)"
+                         stroke="#52c498"
+                         stroke-width="2" />
+
+                <!-- Vertices -->
+                <circle cx="170" cy="69" r="4.5" fill="#e6b76c" />
+                <circle cx="232" cy="114" r="4.5" fill="#52c498" />
+                <circle cx="231" cy="185" r="4.5" fill="#52c498" />
+                <circle cx="170" cy="218" r="4.5" fill="#52c498" />
+                <circle cx="114" cy="182" r="4.5" fill="#52c498" />
+                <circle cx="131" cy="127" r="4.5" fill="#63c7e6" />
+
+                <!-- Labels -->
+                <text x="170" y="38" text-anchor="middle" fill="#ede8dc" font-family="Instrument Sans, sans-serif" font-size="11.5" font-weight="600">Plant Sciences &amp; Lab</text>
+                <text x="170" y="50" text-anchor="middle" fill="#e6b76c" font-family="JetBrains Mono, monospace" font-size="9">MS Foundation</text>
+
+                <text x="262" y="96" text-anchor="start" fill="#ede8dc" font-family="Instrument Sans, sans-serif" font-size="11" font-weight="600">FastAPI &amp; APIs</text>
+                <text x="262" y="108" text-anchor="start" fill="#52c498" font-family="JetBrains Mono, monospace" font-size="9">Implemented</text>
+
+                <text x="262" y="200" text-anchor="start" fill="#ede8dc" font-family="Instrument Sans, sans-serif" font-size="11" font-weight="600">SQL &amp; PostgreSQL</text>
+                <text x="262" y="212" text-anchor="start" fill="#52c498" font-family="JetBrains Mono, monospace" font-size="9">Implemented</text>
+
+                <text x="170" y="264" text-anchor="middle" fill="#ede8dc" font-family="Instrument Sans, sans-serif" font-size="11.5" font-weight="600">HTML, CSS &amp; JS</text>
+                <text x="170" y="277" text-anchor="middle" fill="#52c498" font-family="JetBrains Mono, monospace" font-size="9">Implemented</text>
+
+                <text x="78" y="200" text-anchor="end" fill="#ede8dc" font-family="Instrument Sans, sans-serif" font-size="11" font-weight="600">AI Prompting</text>
+                <text x="78" y="212" text-anchor="end" fill="#52c498" font-family="JetBrains Mono, monospace" font-size="9">Applied</text>
+
+                <text x="78" y="96" text-anchor="end" fill="#ede8dc" font-family="Instrument Sans, sans-serif" font-size="11" font-weight="600">Agents &amp; MCP</text>
+                <text x="78" y="108" text-anchor="end" fill="#63c7e6" font-family="JetBrains Mono, monospace" font-size="9">Learning</text>
+              </svg>
+            </div>
+            <div class="chart-legend">
+              <span class="legend-dot"><i style="background:var(--leaf)"></i>Implemented in Projects</span>
+              <span class="legend-dot"><i style="background:var(--lamp)"></i>MS Scientific Foundation</span>
+              <span class="legend-dot"><i style="background:var(--cyan)"></i>Currently Learning</span>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3>Skills &amp; Readiness Chart</h3>
+              <div class="filter-pills" role="group" aria-label="Filter skills chart">
+                <button class="filter-pill active" type="button" data-chart-filter="all">All</button>
+                <button class="filter-pill" type="button" data-chart-filter="eng">Engineering &amp; AI</button>
+                <button class="filter-pill" type="button" data-chart-filter="sci">Science &amp; Lab</button>
+              </div>
+            </div>
+
+            <div class="skill-bars">
+              <div class="skill-bar-row" data-chart-cat="sci">
+                <div class="skill-bar-meta">
+                  <span class="skill-bar-name">Plant Sciences, Botany &amp; Research Design</span>
+                  <span class="skill-bar-stage">MS Graduate Foundation</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill scientific" style="width: 86%;"></div></div>
+              </div>
+
+              <div class="skill-bar-row" data-chart-cat="sci">
+                <div class="skill-bar-meta">
+                  <span class="skill-bar-name">Plant Pathology, Soil Science &amp; Molecular Biology</span>
+                  <span class="skill-bar-stage">Academic &amp; Lab Trained</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill scientific" style="width: 80%;"></div></div>
+              </div>
+
+              <div class="skill-bar-row" data-chart-cat="eng">
+                <div class="skill-bar-meta">
+                  <span class="skill-bar-name">Python, FastAPI &amp; REST APIs</span>
+                  <span class="skill-bar-stage">Implemented in Projects</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill implemented" style="width: 76%;"></div></div>
+              </div>
+
+              <div class="skill-bar-row" data-chart-cat="eng">
+                <div class="skill-bar-meta">
+                  <span class="skill-bar-name">SQL, PostgreSQL &amp; Database Integration</span>
+                  <span class="skill-bar-stage">Implemented in Projects</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill implemented" style="width: 74%;"></div></div>
+              </div>
+
+              <div class="skill-bar-row" data-chart-cat="eng">
+                <div class="skill-bar-meta">
+                  <span class="skill-bar-name">HTML, CSS, JavaScript &amp; Git / GitHub</span>
+                  <span class="skill-bar-stage">Implemented in Projects</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill implemented" style="width: 75%;"></div></div>
+              </div>
+
+              <div class="skill-bar-row" data-chart-cat="eng">
+                <div class="skill-bar-meta">
+                  <span class="skill-bar-name">Prompt Engineering &amp; AI-Assisted Development</span>
+                  <span class="skill-bar-stage">Applied in Workflow</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill implemented" style="width: 70%;"></div></div>
+              </div>
+
+              <div class="skill-bar-row" data-chart-cat="eng">
+                <div class="skill-bar-meta">
+                  <span class="skill-bar-name">AI Agents, LLM Integrations, Tool Calling &amp; Tokenization</span>
+                  <span class="skill-bar-stage">Currently Learning</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill learning" style="width: 50%;"></div></div>
+              </div>
+
+              <div class="skill-bar-row" data-chart-cat="eng">
+                <div class="skill-bar-meta">
+                  <span class="skill-bar-name">MCP (Model Context Protocol), Firecrawl &amp; Docker</span>
+                  <span class="skill-bar-stage">Exploring &amp; Testing</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill learning" style="width: 45%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
