@@ -1,140 +1,1153 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Rani Bano · Forward Deployed Engineer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,500&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rani Bano · Forward Deployed Engineer | Plant Scientist | AI &amp; Technology Professional | Researcher</title>
+  <meta name="description" content="Rani Bano — Forward Deployed Engineer, Plant Scientist, AI &amp; Technology Professional, and Researcher bridging scientific research with AI, APIs, databases, and real-world software engineering.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="hero">
-  <nav><div class="wrap">
-    <a class="mark" href="#top">Rani Bano</a>
+  <!-- ===========================
+       FIXED HEADER & 12-SECTION NAV
+  =========================== -->
+  <header class="site-header">
+    <div class="wrap nav-primary">
+      <a class="brand" href="#home">
+        <span class="brand-mark">Rani Bano</span>
+        <span class="brand-pill">FDE · AI · Plant Sciences</span>
+      </a>
+      <div class="nav-actions">
+        <a class="btn ghost sm" href="cv.html">Download CV</a>
+        <a class="btn solid sm" href="#contact">Contact</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">
+          All 12 Sections ☰
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-sections" aria-label="Primary portfolio sections">
+      <div class="wrap">
+        <ul class="nav-sections-list">
+          <li><a href="#home" class="active"><span class="num">01</span> Home</a></li>
+          <li><a href="#about"><span class="num">02</span> About Me</a></li>
+          <li><a href="#education"><span class="num">03</span> Education</a></li>
+          <li><a href="#experience"><span class="num">04</span> Professional Experience</a></li>
+          <li><a href="#fde"><span class="num">05</span> Forward Deployed Engineering</a></li>
+          <li><a href="#ai-tech"><span class="num">06</span> AI &amp; Technology</a></li>
+          <li><a href="#research"><span class="num">07</span> Research</a></li>
+          <li><a href="#projects"><span class="num">08</span> Projects</a></li>
+          <li><a href="#lab-skills"><span class="num">09</span> Laboratory Skills</a></li>
+          <li><a href="#certifications"><span class="num">10</span> Certifications</a></li>
+          <li><a href="#phd"><span class="num">11</span> PhD &amp; Research Interests</a></li>
+          <li><a href="#contact"><span class="num">12</span> Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile 12-Section Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
     <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#path">Path</a></li>
-      <li><a href="#work">Work</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div></nav>
-
-  <div class="beam" aria-hidden="true"></div>
-  <svg class="vine" viewBox="0 0 300 700" aria-hidden="true" preserveAspectRatio="xMidYMax meet">
-    <path d="M150 700 C150 600 90 560 110 470 C130 380 200 360 180 270 C165 205 120 190 135 110 C142 70 160 45 170 20"/>
-    <path d="M112 480 C70 470 50 440 40 410" style="animation-delay:2.2s"/>
-    <path d="M182 280 C225 270 250 240 262 205" style="animation-delay:2.8s"/>
-    <path d="M136 120 C100 110 85 85 80 60" style="animation-delay:3.4s"/>
-    <ellipse class="leaf" cx="40" cy="408" rx="16" ry="7" transform="rotate(-60 40 408)" style="animation-delay:3.4s"/>
-    <ellipse class="leaf" cx="262" cy="203" rx="17" ry="7" transform="rotate(-55 262 203)" style="animation-delay:4s"/>
-    <ellipse class="leaf" cx="80" cy="58" rx="14" ry="6" transform="rotate(-70 80 58)" style="animation-delay:4.6s"/>
-    <ellipse class="leaf" cx="171" cy="18" rx="12" ry="5" transform="rotate(-80 171 18)" style="animation-delay:5s"/>
-  </svg>
-
-  <div class="wrap hero-copy" id="top">
-    <p class="role">Forward Deployed Engineer</p>
-    <h1>Rani<em>Bano</em></h1>
-    <p class="tag">I trained as a plant scientist and now ship software where it’s needed most: inside the customer’s real problem.</p>
-    <div class="cta">
-      <a class="btn solid" href="#work">See my work</a>
-      <a class="btn ghost" href="#contact">Get in touch</a>
-    </div>
-  </div>
-</header>
-
-<main>
-<section id="about">
-  <div class="wrap about">
-    <div>
-      <h2>Where biology meets deployment.</h2>
-      <p class="lede">Plants taught me to watch a system closely, because small signals show up long before the failure does.</p>
-      <p>With an MS in Plant Sciences, I spent years learning how living systems respond to their environment. As a forward deployed engineer, I bring that same patience and curiosity to customers’ messy, real-world problems.</p>
-      <p>I sit next to the people who use the product. I listen, build the integration that fits, and stay until it works in production.</p>
-    </div>
-    <dl class="facts">
-      <dt>Role</dt><dd>Forward Deployed Engineer</dd>
-      <dt>Education</dt><dd>MS, Plant Sciences</dd>
-      <dt>Training</dt><dd>Forward Deployed Engineering course</dd>
-      <dt>Strength</dt><dd>Turning vague needs into working systems</dd>
-    </dl>
-  </div>
-</section>
-
-<section class="path" id="path">
-  <div class="wrap">
-    <h2>An unusual route to engineering.</h2>
-    <ol class="steps">
-      <li>
-        <h3>MS in Plant Sciences</h3>
-        <p>Learned to design careful experiments, read noisy data, and explain findings to people outside the lab.</p>
-      </li>
-      <li>
-        <h3>Forward Deployed Engineering course</h3>
-        <p>Added the technical craft: integrations, data pipelines, and shipping software with a customer in the room.</p>
-      </li>
-      <li>
-        <h3>Forward Deployed Engineer</h3>
-        <p>Now embedded with customers, turning their hardest problems into reliable, working solutions.</p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section id="work">
-  <div class="wrap">
-    <h2>Selected work.</h2>
-
-    <article class="scene">
-      <div><h3>Field to Dashboard</h3><div class="kind">Agriculture analytics</div></div>
-      <div>
-        <p>Combined soil sensor readings and satellite imagery into one live dashboard, so growers could spot crop stress days earlier.</p>
-        <div class="stack">Python, PostgreSQL, React, geospatial APIs</div>
-      </div>
-    </article>
-
-    <article class="scene">
-      <div><h3>Leaf Lens</h3><div class="kind">Computer vision</div></div>
-      <div>
-        <p>A plant disease classifier that turns a phone photo of a leaf into a diagnosis and a suggested next step.</p>
-        <div class="stack">PyTorch, FastAPI, mobile web</div>
-      </div>
-    </article>
-
-    <article class="scene">
-      <div><h3>One-Week Onboarding</h3><div class="kind">Customer deployment</div></div>
-      <div>
-        <p>Deployed an AI support assistant on a customer’s own data, from first call to live traffic in five working days.</p>
-        <div class="stack">LLM APIs, retrieval, SSO, observability</div>
-      </div>
-    </article>
-
-    <article class="scene">
-      <div><h3>Pipeline Rescue</h3><div class="kind">Data engineering</div></div>
-      <div>
-        <p>Rebuilt a failing nightly ingestion job with retries, alerts, and clear runbooks, so the customer’s team stopped getting paged at 3 a.m.</p>
-        <div class="stack">Airflow, SQL, Docker, monitoring</div>
-      </div>
-    </article>
-
-    <p class="note">Project details are placeholders. Replace them with your own work.</p>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>Let’s build something that works in the field.</h2>
-    <p class="lede">If you have a hard problem and a deadline, I’d like to hear about it.</p>
-    <ul class="links">
-      <li><a href="mailto:hello@example.com">hello@example.com</a></li>
-      <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
-      <li><a href="https://github.com/">GitHub</a></li>
+      <li><a href="#home"><span class="num">01</span> Home</a></li>
+      <li><a href="#about"><span class="num">02</span> About Me</a></li>
+      <li><a href="#education"><span class="num">03</span> Education</a></li>
+      <li><a href="#experience"><span class="num">04</span> Professional Experience</a></li>
+      <li><a href="#fde"><span class="num">05</span> Forward Deployed Engineering</a></li>
+      <li><a href="#ai-tech"><span class="num">06</span> AI &amp; Technology</a></li>
+      <li><a href="#research"><span class="num">07</span> Research</a></li>
+      <li><a href="#projects"><span class="num">08</span> Projects</a></li>
+      <li><a href="#lab-skills"><span class="num">09</span> Laboratory Skills</a></li>
+      <li><a href="#certifications"><span class="num">10</span> Certifications</a></li>
+      <li><a href="#phd"><span class="num">11</span> PhD &amp; Research Interests</a></li>
+      <li><a href="#contact"><span class="num">12</span> Contact</a></li>
     </ul>
   </div>
-</section>
-</main>
 
-<footer><div class="wrap">© 2026 Rani Bano</div></footer>
+  <!-- ===========================
+       01. HOME & 3D INTERACTIVE HERO
+  =========================== -->
+  <section id="home" class="hero">
+    <canvas id="hero-3d-canvas" aria-hidden="true"></canvas>
+    <div class="hero-scrim" aria-hidden="true"></div>
+
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="identity-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Forward Deployed Engineer | Plant Scientist | AI &amp; Technology Professional | Researcher</span>
+        </div>
+
+        <h1 class="hero-name">Rani <em>Bano</em></h1>
+
+        <p class="hero-headline">
+          Bridging Science, Artificial Intelligence and Engineering to Build Real-World Solutions.
+        </p>
+
+        <p class="hero-intro">
+          I bring together an academic foundation in Plant Sciences and research with modern engineering,
+          AI technologies, software development, and problem-solving. My interests lie in building practical
+          technology solutions that connect scientific knowledge with real-world challenges.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn solid" href="#fde">Forward Deployed Engineering</a>
+          <a class="btn ghost" href="#projects">Explore Projects</a>
+          <a class="btn cyan" href="cv.html">View / Download CV</a>
+        </div>
+
+        <div class="hero-pillars" aria-label="Core disciplines">
+          <span>FastAPI &amp; PostgreSQL</span>
+          <span>AI Agents &amp; MCP</span>
+          <span>Plant Sciences &amp; Biology</span>
+          <span>Climate-Resilient Agriculture</span>
+        </div>
+      </div>
+
+      <aside class="hero-hud" aria-label="Interactive 3D scene controls">
+        <div class="hud-top">
+          <span class="hud-label">Interactive 3D Scene · Three.js</span>
+          <button id="hud-toggle-motion" class="hud-btn" type="button">Pause 3D</button>
+        </div>
+        <p class="hud-concept">“From Biological Systems to Intelligent Engineering Solutions.”</p>
+        <div class="hud-controls" role="group" aria-label="Focus 3D layers">
+          <button class="hud-btn active" type="button" data-scene-focus="unified">Unified View</button>
+          <button class="hud-btn" type="button" data-scene-focus="bio">Plant &amp; Roots</button>
+          <button class="hud-btn" type="button" data-scene-focus="dna">DNA &amp; Molecules</button>
+          <button class="hud-btn" type="button" data-scene-focus="neural">AI Neural Net</button>
+        </div>
+        <p class="hud-hint">Move cursor to orbit Himalayan ridges, roots, DNA helix &amp; neural data streams.</p>
+      </aside>
+    </div>
+  </section>
+
+  <main>
+    <!-- ===========================
+         02. ABOUT ME & UNIFIED CAREER POSITIONING
+    =========================== -->
+    <section id="about" class="band">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">02 · About Me</span>
+          <h2>One unified identity across living systems and intelligent software.</h2>
+          <p class="sec-lede">
+            Trained as a Plant Scientist and now operating as a Forward Deployed Engineer, I connect
+            domain rigor with practical software, APIs, databases, and emerging AI workflows.
+          </p>
+        </div>
+
+        <div class="about-layout reveal">
+          <div>
+            <p>
+              My scientific background in Plant Sciences taught me how to investigate complex living systems,
+              design structured experiments, interpret noisy observations, and separate real signals from assumptions.
+              In software and AI engineering, those exact habits translate directly into diagnosing real operational
+              problems, modeling clean database schemas, designing reliable APIs, and iterating closely with users.
+            </p>
+            <p>
+              As a <strong>Forward Deployed Engineer (FDE)</strong>, I focus on the critical bridge between modern
+              AI/software capabilities and real-world deployment—translating ambiguous business or scientific needs
+              into concrete backends, full-stack applications, data workflows, and agentic tool integrations.
+            </p>
+            <p>
+              Rather than splitting my career into two disconnected tracks, I actively unite scientific inquiry
+              and engineering execution—preparing equally well for <strong>Forward Deployed Engineering &amp; AI roles</strong>
+              and <strong>international PhD, research, and scholarship opportunities</strong>.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Professional Profile</h3>
+            <dl class="facts">
+              <div class="facts-row">
+                <dt>Primary Identity</dt>
+                <dd>Forward Deployed Engineer | Plant Scientist | AI &amp; Technology Professional | Researcher</dd>
+              </div>
+              <div class="facts-row">
+                <dt>Engineering Focus</dt>
+                <dd>Python, FastAPI, PostgreSQL, REST APIs, Full-Stack Web, AI Agents &amp; MCP Exploration</dd>
+              </div>
+              <div class="facts-row">
+                <dt>Scientific Foundation</dt>
+                <dd>MS in Plant Sciences — Botany, Plant Pathology, Soil Science, Molecular Biology</dd>
+              </div>
+              <div class="facts-row">
+                <dt>Open Opportunities</dt>
+                <dd>FDE / AI &amp; Software Engineering Roles · International PhD &amp; Research Collaborations</dd>
+              </div>
+              <div class="facts-row">
+                <dt>Curriculum Vitae</dt>
+                <dd><a href="cv.html" style="color: var(--lamp); text-decoration: underline;">Open Printable / Downloadable CV →</a></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="positioning-grid reveal">
+          <article class="card track-card eng">
+            <span class="badge learning">Career Direction 01</span>
+            <h3 style="margin-top:0.75rem;">Engineering &amp; Technology</h3>
+            <p>
+              Forward Deployed Engineering, AI agents, software development, REST APIs, PostgreSQL databases,
+              tool connectivity, and practical AI-powered solutions designed around real user and business problems.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Forward Deployed Engineering</span>
+              <span class="tag">AI Agents &amp; MCP</span>
+              <span class="tag">Backend &amp; APIs</span>
+              <span class="tag">Databases</span>
+            </div>
+          </article>
+
+          <article class="card track-card sci">
+            <span class="badge implemented">Career Direction 02</span>
+            <h3 style="margin-top:0.75rem;">Scientific &amp; Academic Research</h3>
+            <p>
+              Plant Sciences, Botany, Plant Pathology, Soil Science, Molecular Biology, Climate-Resilient
+              Agriculture, and interdisciplinary PhD research combining experimental biology with computational tools.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Plant Sciences</span>
+              <span class="tag">Plant Pathology</span>
+              <span class="tag">Soil &amp; Molecular Biology</span>
+              <span class="tag">Climate-Resilient Agriculture</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         03. EDUCATION
+    =========================== -->
+    <section id="education" class="band alt">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">03 · Education</span>
+          <h2>Interdisciplinary academic training.</h2>
+          <p class="sec-lede">
+            Combining graduate scientific research in Plant Sciences with hands-on applied training in
+            Forward Deployed Engineering, backend architecture, and AI systems.
+          </p>
+        </div>
+
+        <ol class="timeline reveal">
+          <li class="timeline-item highlight">
+            <div class="timeline-meta">
+              <span class="badge learning">Applied Engineering Training</span>
+            </div>
+            <h3>Forward Deployed Engineering &amp; AI Development Training</h3>
+            <div class="timeline-org">Applied Software, API, Database &amp; AI Engineering Program</div>
+            <p>
+              Hands-on technical training focused on real-world software deployment: building RESTful APIs
+              with Python and FastAPI, integrating PostgreSQL databases, authentication and role-based access,
+              Git/GitHub workflows, LLM integration, prompt engineering, and Model Context Protocol (MCP) exploration.
+            </p>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="badge implemented">Graduate Degree</span>
+            </div>
+            <h3>Master of Science (MS) in Plant Sciences</h3>
+            <div class="timeline-org">Plant Sciences, Botany &amp; Agricultural Research</div>
+            <p>
+              Graduate-level scientific training in experimental research design, plant-environment interactions,
+              botany, plant pathology, soil science, and molecular biology—developing analytical discipline,
+              scientific writing, and rigorous data interpretation.
+            </p>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="badge neutral">Undergraduate Foundation</span>
+            </div>
+            <h3>Bachelor’s Degree in Biological / Plant Sciences</h3>
+            <div class="timeline-org">Core Botany, Biology &amp; Laboratory Foundations</div>
+            <p>
+              Foundational coursework and laboratory training across plant anatomy, physiology, ecology,
+              soil systems, genetics, and scientific methodology.
+            </p>
+          </li>
+        </ol>
+
+        <p class="cv-note reveal">
+          <strong>Academic Verification Note:</strong> Exact university names, graduation years, GPA/CGPA,
+          and MS thesis title are kept free of assumptions and can be synced directly from the official CV PDF upon request.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===========================
+         04. PROFESSIONAL EXPERIENCE
+    =========================== -->
+    <section id="experience" class="band">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">04 · Professional Experience</span>
+          <h2>Applied engineering delivery &amp; scientific research practice.</h2>
+          <p class="sec-lede">
+            Transitioning from biological research into end-to-end software development and Forward Deployed Engineering,
+            delivering practical backend systems, full-stack web architectures, and AI-assisted workflows.
+          </p>
+        </div>
+
+        <ol class="timeline reveal">
+          <li class="timeline-item highlight">
+            <div class="timeline-meta">
+              <span class="badge learning">Current Focus · Engineering &amp; AI</span>
+            </div>
+            <h3>Forward Deployed Engineer (FDE) &amp; AI Application Builder</h3>
+            <div class="timeline-org">Independent &amp; Applied Engineering Projects</div>
+            <ul class="clean-list">
+              <li>Architecting and implementing RESTful backend APIs with Python, FastAPI, and PostgreSQL (including authentication, role-based access, product catalogs, and order management).</li>
+              <li>Designing full-stack e-commerce architecture with customer storefronts, shopping cart flows, and database-driven admin dashboards.</li>
+              <li>Applying AI-assisted software development, prompt engineering, and LLM integrations to accelerate iteration and problem-solving.</li>
+              <li>Actively prototyping AI agent architectures, tool calling, MCP server connections, and external web-data workflows.</li>
+            </ul>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="badge implemented">Scientific Research Background</span>
+            </div>
+            <h3>Plant Sciences Researcher</h3>
+            <div class="timeline-org">Academic &amp; Laboratory Research</div>
+            <ul class="clean-list">
+              <li>Designed and executed structured biological observations and laboratory investigations across plant sciences, botany, pathology, and soil-plant systems.</li>
+              <li>Collected, organized, and analyzed experimental datasets with attention to environmental variables and reproducibility.</li>
+              <li>Communicated complex biological findings clearly across academic reports, presentations, and interdisciplinary discussions.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===========================
+         05. FORWARD DEPLOYED ENGINEERING & AI SOLUTIONS
+    =========================== -->
+    <section id="fde" class="band alt">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">05 · Forward Deployed Engineering</span>
+          <h2>Forward Deployed Engineering &amp; AI Solutions</h2>
+          <p class="sec-lede">
+            A Forward Deployed Engineer works directly at the intersection of technology and real-world problems—bridging
+            AI, software engineering, APIs, databases, and customer workflows to turn complex requirements into working systems.
+          </p>
+        </div>
+
+        <!-- 8 Pillars of FDE -->
+        <div class="fde-pillars reveal">
+          <div class="pillar-card">
+            <div class="pillar-num">01 · INTERSECTION</div>
+            <h4>Artificial Intelligence</h4>
+            <p>Applying LLMs and structured prompting where AI creates measurable value over static workflows.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">02 · INTERSECTION</div>
+            <h4>Software Engineering</h4>
+            <p>Building maintainable backend APIs, clean web interfaces, and version-controlled codebases.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">03 · INTERSECTION</div>
+            <h4>Machine Learning</h4>
+            <p>Connecting scientific data literacy with applied ML concepts for diagnostics and decision support.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">04 · INTERSECTION</div>
+            <h4>Data &amp; APIs</h4>
+            <p>Modeling relational PostgreSQL schemas and exposing validated REST endpoints for reliable integration.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">05 · INTERSECTION</div>
+            <h4>Customer Problem-Solving</h4>
+            <p>Listening closely to operational bottlenecks and translating messy domain needs into scoped builds.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">06 · INTERSECTION</div>
+            <h4>AI Agent Development</h4>
+            <p>Exploring agentic orchestration where models reason over context and invoke deterministic tools.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">07 · INTERSECTION</div>
+            <h4>Tool Integration</h4>
+            <p>Connecting external services, databases, and web data via REST APIs and MCP protocols.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">08 · INTERSECTION</div>
+            <h4>Real-World Implementation</h4>
+            <p>Focusing on working deployments, honest iteration, and practical usability over abstract theory.</p>
+          </div>
+        </div>
+
+        <!-- Honest Technology & Tool Matrix -->
+        <div class="filter-bar reveal">
+          <div>
+            <h3 style="font-family: var(--serif); font-size: 1.75rem; margin: 0 0 0.2rem;">Technologies &amp; Honest Experience Map</h3>
+            <p style="font-size: 0.9rem; color: var(--mute); margin: 0;">
+              Transparent distinction between tools implemented in projects and technologies actively being learned and deepened.
+            </p>
+          </div>
+          <div class="filter-pills" role="group" aria-label="Filter technologies by proficiency stage">
+            <button class="filter-pill active" type="button" data-tech-filter="all">All (14)</button>
+            <button class="filter-pill" type="button" data-tech-filter="implemented">Implemented in Projects (8)</button>
+            <button class="filter-pill" type="button" data-tech-filter="learning">Currently Learning &amp; Building (6)</button>
+          </div>
+        </div>
+
+        <div class="tech-matrix reveal">
+          <!-- Implemented in Projects -->
+          <div class="tech-item" data-tech-status="implemented">
+            <div class="tech-item-top">
+              <span class="tech-name">Python</span>
+              <span class="badge implemented">Implemented</span>
+            </div>
+            <p class="tech-desc">Core backend development language used for APIs, data handling, and scripting.</p>
+          </div>
+
+          <div class="tech-item" data-tech-status="implemented">
+            <div class="tech-item-top">
+              <span class="tech-name">FastAPI</span>
+              <span class="badge implemented">Implemented</span>
+            </div>
+            <p class="tech-desc">Built backend REST APIs with schema validation, authentication, and RBAC routes.</p>
+          </div>
+
+          <div class="tech-item" data-tech-status="implemented">
+            <div class="tech-item-top">
+              <span class="tech-name">REST APIs</span>
+              <span class="badge implemented">Implemented</span>
+            </div>
+            <p class="tech-desc">Designed structured HTTP endpoints for products, orders, authentication, and admin flows.</p>
+          </div>
+
+          <div class="tech-item" data-tech-status="implemented">
+            <div class="tech-item-top">
+              <span class="tech-name">SQL &amp; PostgreSQL</span>
+              <span class="badge implemented">Implemented</span>
+            </div>
+            <p class="tech-desc">Relational data modeling, queries, and persistent storage for order and e-commerce systems.</p>
+          </div>
+
+          <div class="tech-item" data-tech-status="implemented">
+            <div class="tech-item-top">
+              <span class="tech-name">Database Integration</span>
+              <span class="badge implemented">Implemented</span>
+            </div>
+            <p class="tech-desc">Connected FastAPI backends and application logic directly to PostgreSQL databases.</p>
+          </div>
+
+          <div class="tech-item" data-tech-status="implemented">
+            <div class="tech-item-top">
+              <span class="tech-name">HTML, CSS &amp; JavaScript</span>
+              <span class="badge implemented">Implemented</span>
+            </div>
+            <p class="tech-desc">Responsive web interfaces, e-commerce storefront layouts, and interactive client logic.</p>
+          </div>
+
+          <div class="tech-item" data-tech-status="implemented">
+            <div class="tech-item-top">
+              <span class="tech-name">Git &amp; GitHub</span>
+              <span class="badge implemented">Implemented</span>
+            </div>
+            <p class="tech-desc">Version control, branching, repository management, and Git-connected Netlify deployment.</p>
+          </div>
+
+          <div class="tech-item" data-tech-status="implemented">
+            <div class="tech-item-top">
+              <span class="tech-name">Prompt Engineering</span>
+              <span class="badge implemented">Implemented</span>
+            </div>
+            <p class="tech-desc">Structured prompting for AI-assisted development, specification refinement, and LLM tasks.</p>
+          </div>
+
+          <!-- Currently Learning & Deepening -->
+          <div class="tech-item" data-tech-status="learning">
+            <div class="tech-item-top">
+              <span class="tech-name">Docker</span>
+              <span class="badge learning">Learning</span>
+            </div>
+            <p class="tech-desc">Learning containerization workflows for reproducible local and deployment environments.</p>
+          </div>
+
+          <div class="tech-item" data-tech-status="learning">
+            <div class="tech-item-top">
+              <span class="tech-name">MCP (Model Context Protocol)</span>
+              <span class="badge learning">Learning</span>
+            </div>
+            <p class="tech-desc">Actively exploring MCP server architecture and standardized agent-to-tool connectivity.</p>
+          </div>
+
+          <div class="tech-item" data-tech-status="learning">
+            <div class="tech-item-top">
+              <span class="tech-name">AI Agents</span>
+              <span class="badge learning">Learning</span>
+            </div>
+            <p class="tech-desc">Studying multi-step agentic design patterns, orchestration, and reliability guardrails.</p>
+          </div>
+
+          <div class="tech-item" data-tech-status="learning">
+            <div class="tech-item-top">
+              <span class="tech-name">LLM Integrations</span>
+              <span class="badge learning">Learning</span>
+            </div>
+            <p class="tech-desc">Building practical fluency in integrating LLM APIs into backend services and workflows.</p>
+          </div>
+
+          <div class="tech-item" data-tech-status="learning">
+            <div class="tech-item-top">
+              <span class="tech-name">Tool Calling</span>
+              <span class="badge learning">Learning</span>
+            </div>
+            <p class="tech-desc">Learning structured function/tool calling so models interact safely with APIs and databases.</p>
+          </div>
+
+          <div class="tech-item" data-tech-status="learning">
+            <div class="tech-item-top">
+              <span class="tech-name">Tokenization</span>
+              <span class="badge learning">Learning</span>
+            </div>
+            <p class="tech-desc">Studying how LLMs tokenize text, manage context budgets, and optimize prompt efficiency.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         06. AI & TECHNOLOGY — AI AGENT & MCP INTEGRATION
+    =========================== -->
+    <section id="ai-tech" class="band">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">06 · AI &amp; Technology</span>
+          <h2>AI Agent &amp; MCP Integration</h2>
+          <p class="sec-lede">
+            Exploring how modern LLM applications move beyond standalone chat—connecting through
+            Model Context Protocol (MCP) servers, external web tools, REST APIs, and PostgreSQL databases.
+            Integrations are marked honestly and only upgraded to “Implemented &amp; Tested” once verified end-to-end.
+          </p>
+        </div>
+
+        <div class="grid-4 reveal">
+          <div class="card">
+            <span class="badge implemented">Tested in Practice</span>
+            <h3 style="margin-top:0.65rem; font-size:1.25rem;">AI-Assisted Development</h3>
+            <p style="font-size:0.9rem;">Using AI engineering tools to accelerate architecture design, code review, debugging, and deployment workflows.</p>
+          </div>
+          <div class="card">
+            <span class="badge implemented">Tested in Practice</span>
+            <h3 style="margin-top:0.65rem; font-size:1.25rem;">API &amp; Database Connectivity</h3>
+            <p style="font-size:0.9rem;">Connecting FastAPI services to PostgreSQL tables with typed schemas and authenticated endpoints.</p>
+          </div>
+          <div class="card">
+            <span class="badge progress">Exploring &amp; Testing</span>
+            <h3 style="margin-top:0.65rem; font-size:1.25rem;">MCP Servers &amp; External Tools</h3>
+            <p style="font-size:0.9rem;">Learning MCP client/server patterns for clean, reusable tool discovery across external APIs and local services.</p>
+          </div>
+          <div class="card">
+            <span class="badge progress">Exploring &amp; Testing</span>
+            <h3 style="margin-top:0.65rem; font-size:1.25rem;">Firecrawl &amp; Agentic Workflows</h3>
+            <p style="font-size:0.9rem;">Evaluating Firecrawl web extraction and multi-step LLM agent loops before marking production-ready.</p>
+          </div>
+        </div>
+
+        <!-- Interactive SVG Architecture Diagram -->
+        <div class="arch-shell reveal">
+          <div class="arch-toolbar">
+            <div>
+              <h3>Interactive AI Agent, MCP &amp; Data Architecture</h3>
+              <p style="font-size:0.86rem; color:var(--mute); margin:0.2rem 0 0;">
+                Click any component to inspect its role and honest verification status, or simulate a live tool-calling flow.
+              </p>
+            </div>
+            <button id="arch-simulate-btn" class="btn cyan sm" type="button">Simulate Agent Flow ▶</button>
+          </div>
+
+          <div class="arch-canvas-wrap">
+            <svg class="arch-svg" viewBox="0 0 920 310" role="img" aria-label="Interactive diagram showing how an AI agent communicates with MCP servers, Firecrawl, FastAPI REST APIs, and PostgreSQL">
+              <defs>
+                <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#63c7e6" />
+                </marker>
+              </defs>
+
+              <!-- Connecting Edges -->
+              <path id="e-user-agent" class="arch-edge" d="M 178 155 L 236 155" marker-end="url(#arrow)" />
+              <path id="e-agent-mcp" class="arch-edge" d="M 418 155 L 476 155" marker-end="url(#arrow)" />
+              <path id="e-mcp-firecrawl" class="arch-edge" d="M 656 128 C 692 128, 692 58, 728 58" marker-end="url(#arrow)" />
+              <path id="e-mcp-api" class="arch-edge" d="M 656 155 L 728 155" marker-end="url(#arrow)" />
+              <path id="e-mcp-db" class="arch-edge" d="M 656 182 C 692 182, 692 252, 728 252" marker-end="url(#arrow)" />
+              <path id="e-api-db" class="arch-edge" d="M 818 192 L 818 214" marker-end="url(#arrow)" />
+
+              <!-- Node 1: User / Domain Input -->
+              <g class="arch-node selected" data-node="user" tabindex="0" role="button" aria-label="Inspect User Request stage">
+                <rect x="18" y="110" width="160" height="90" rx="12" />
+                <text x="98" y="138" text-anchor="middle" fill="#e6b76c" font-family="JetBrains Mono, monospace" font-size="10">01 · INPUT</text>
+                <text x="98" y="160" text-anchor="middle" fill="#ede8dc" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600">User / Domain</text>
+                <text x="98" y="180" text-anchor="middle" fill="#86988f" font-family="JetBrains Mono, monospace" font-size="10">Business or Lab Query</text>
+              </g>
+
+              <!-- Node 2: AI Agent & LLM Core -->
+              <g class="arch-node" data-node="agent" tabindex="0" role="button" aria-label="Inspect AI Agent and LLM Core">
+                <rect x="240" y="102" width="178" height="106" rx="12" />
+                <text x="329" y="130" text-anchor="middle" fill="#63c7e6" font-family="JetBrains Mono, monospace" font-size="10">02 · REASONING</text>
+                <text x="329" y="153" text-anchor="middle" fill="#ede8dc" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600">AI Agent &amp; LLM</text>
+                <text x="329" y="173" text-anchor="middle" fill="#86988f" font-family="JetBrains Mono, monospace" font-size="10">Prompts · Tokens</text>
+                <text x="329" y="190" text-anchor="middle" fill="#86988f" font-family="JetBrains Mono, monospace" font-size="10">Tool Calling</text>
+              </g>
+
+              <!-- Node 3: MCP Layer -->
+              <g class="arch-node" data-node="mcp" tabindex="0" role="button" aria-label="Inspect MCP Client and Server Layer">
+                <rect x="480" y="102" width="176" height="106" rx="12" />
+                <text x="568" y="130" text-anchor="middle" fill="#e6b76c" font-family="JetBrains Mono, monospace" font-size="10">03 · PROTOCOL</text>
+                <text x="568" y="153" text-anchor="middle" fill="#ede8dc" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600">MCP Layer</text>
+                <text x="568" y="173" text-anchor="middle" fill="#86988f" font-family="JetBrains Mono, monospace" font-size="10">Tool Discovery</text>
+                <text x="568" y="190" text-anchor="middle" fill="#e6b76c" font-family="JetBrains Mono, monospace" font-size="9.5">Status: Exploring</text>
+              </g>
+
+              <!-- Node 4a: Firecrawl -->
+              <g class="arch-node" data-node="firecrawl" tabindex="0" role="button" aria-label="Inspect Firecrawl external web tool">
+                <rect x="730" y="20" width="174" height="76" rx="11" />
+                <text x="817" y="45" text-anchor="middle" fill="#e6b76c" font-family="JetBrains Mono, monospace" font-size="9.5">EXTERNAL WEB TOOL</text>
+                <text x="817" y="65" text-anchor="middle" fill="#ede8dc" font-family="Instrument Sans, sans-serif" font-size="13.5" font-weight="600">Firecrawl MCP</text>
+                <text x="817" y="83" text-anchor="middle" fill="#e6b76c" font-family="JetBrains Mono, monospace" font-size="9.5">In Exploration</text>
+              </g>
+
+              <!-- Node 4b: FastAPI -->
+              <g class="arch-node" data-node="api" tabindex="0" role="button" aria-label="Inspect FastAPI REST services">
+                <rect x="730" y="117" width="174" height="76" rx="11" />
+                <text x="817" y="142" text-anchor="middle" fill="#52c498" font-family="JetBrains Mono, monospace" font-size="9.5">BACKEND SERVICE</text>
+                <text x="817" y="162" text-anchor="middle" fill="#ede8dc" font-family="Instrument Sans, sans-serif" font-size="13.5" font-weight="600">FastAPI REST APIs</text>
+                <text x="817" y="180" text-anchor="middle" fill="#52c498" font-family="JetBrains Mono, monospace" font-size="9.5">Implemented &amp; Tested</text>
+              </g>
+
+              <!-- Node 4c: PostgreSQL -->
+              <g class="arch-node" data-node="db" tabindex="0" role="button" aria-label="Inspect PostgreSQL database">
+                <rect x="730" y="214" width="174" height="76" rx="11" />
+                <text x="817" y="239" text-anchor="middle" fill="#52c498" font-family="JetBrains Mono, monospace" font-size="9.5">PERSISTENT STORAGE</text>
+                <text x="817" y="259" text-anchor="middle" fill="#ede8dc" font-family="Instrument Sans, sans-serif" font-size="13.5" font-weight="600">PostgreSQL DB</text>
+                <text x="817" y="277" text-anchor="middle" fill="#52c498" font-family="JetBrains Mono, monospace" font-size="9.5">Implemented &amp; Tested</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="arch-inspector">
+            <div class="arch-detail">
+              <span id="arch-detail-badge" class="badge implemented">Implemented Pattern</span>
+              <h4 id="arch-detail-title">1. User / Domain Request</h4>
+              <p id="arch-detail-text">
+                A customer, researcher, or internal operator asks a real-world question (e.g., querying order status,
+                summarizing product stock, or retrieving scientific web sources).
+              </p>
+            </div>
+            <pre id="arch-detail-trace" class="arch-trace">{
+  "stage": "client_request",
+  "input": "Check pending orders and extract supplier updates",
+  "context": "Forward Deployed Workflow"
+}</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         07. RESEARCH
+    =========================== -->
+    <section id="research" class="band alt">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">07 · Research</span>
+          <h2>Scientific inquiry meets computational problem-solving.</h2>
+          <p class="sec-lede">
+            Rooted in Plant Sciences and Himalayan agro-ecological contexts, my research perspective examines how
+            living plant systems respond to pathogens, soil conditions, and climatic stress—and how modern AI and
+            data engineering can support faster, more reproducible science.
+          </p>
+        </div>
+
+        <div class="grid-3 reveal">
+          <article class="card">
+            <span class="badge implemented">Core Discipline</span>
+            <h3 style="margin-top:0.7rem;">Botany &amp; Plant Pathology</h3>
+            <p>
+              Investigating plant morphology, physiological stress indicators, host–pathogen dynamics,
+              and early detection of plant health challenges in real-world growing environments.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge implemented">Core Discipline</span>
+            <h3 style="margin-top:0.7rem;">Soil Science &amp; Molecular Biology</h3>
+            <p>
+              Studying soil–plant nutrient interactions, rhizosphere health, and molecular mechanisms
+              underlying plant adaptation, resilience, and productivity.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge learning">Interdisciplinary Bridge</span>
+            <h3 style="margin-top:0.7rem;">Climate-Resilient Agriculture &amp; AI</h3>
+            <p>
+              Connecting structured biological data collection with APIs, relational databases, and
+              AI-assisted analysis to address food security and climate adaptation challenges.
+            </p>
+          </article>
+        </div>
+
+        <p class="cv-note reveal">
+          <strong>Thesis &amp; Publications Slot:</strong> Specific MS thesis details, manuscript titles, and
+          conference abstracts will be linked directly here once synced from the official academic CV file.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===========================
+         08. PROJECTS (INTERACTIVE PORTFOLIO)
+    =========================== -->
+    <section id="projects" class="band">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">08 · Projects</span>
+          <h2>AI &amp; Software Engineering Portfolio</h2>
+          <p class="sec-lede">
+            Real engineering work built with Python, FastAPI, PostgreSQL, and web technologies—presented with
+            transparent development status and interactive system previews.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal">
+          <div class="filter-pills" role="group" aria-label="Filter projects by category">
+            <button class="filter-pill active" type="button" data-project-filter="all">All Projects</button>
+            <button class="filter-pill" type="button" data-project-filter="backend">Backend &amp; APIs</button>
+            <button class="filter-pill" type="button" data-project-filter="fullstack">Full-Stack E-Commerce</button>
+            <button class="filter-pill" type="button" data-project-filter="ai">AI &amp; MCP Lab</button>
+          </div>
+        </div>
+
+        <div class="projects-stack">
+          <!-- PROJECT 1: Noor Foods -->
+          <article class="project-card reveal" data-project-category="backend" data-preview-group="noor">
+            <div class="project-visual">
+              <div class="preview-bar">
+                <span class="preview-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <div class="preview-tabs">
+                  <button class="preview-tab active" type="button" data-preview-tab="endpoints">API Routes</button>
+                  <button class="preview-tab" type="button" data-preview-tab="schema">DB Schema</button>
+                </div>
+              </div>
+
+              <div class="preview-screen" data-preview-panel="endpoints">
+                <div style="color: var(--lamp); margin-bottom: 0.65rem;">// Noor Foods · FastAPI Endpoints</div>
+                <div class="endpoint-row"><span class="method post">POST</span><span>/auth/register &amp; /auth/login</span></div>
+                <div class="endpoint-row"><span class="method get">GET</span><span>/products · Catalog listing</span></div>
+                <div class="endpoint-row"><span class="method post">POST</span><span>/products · Admin role required</span></div>
+                <div class="endpoint-row"><span class="method post">POST</span><span>/orders · Authenticated user order</span></div>
+                <div class="endpoint-row"><span class="method patch">PATCH</span><span>/orders/{id}/status · Admin RBAC</span></div>
+              </div>
+
+              <div class="preview-screen" data-preview-panel="schema" hidden>
+                <div style="color: var(--cyan); margin-bottom: 0.65rem;">// PostgreSQL Relational Core</div>
+                <div>users (id, email, password_hash, role)</div>
+                <div>products (id, name, price, stock, active)</div>
+                <div>orders (id, user_id → users.id, status, total)</div>
+                <div>order_items (order_id, product_id, qty)</div>
+                <div style="margin-top:0.65rem; color: var(--leaf);">✓ Role-based access: customer | admin</div>
+              </div>
+
+              <div class="preview-caption">Interactive Architecture Preview · Screenshots &amp; live demo link can be attached upon public deployment.</div>
+            </div>
+
+            <div class="project-body">
+              <div>
+                <div class="project-top-row">
+                  <span class="badge implemented">Core Backend Implemented</span>
+                  <span class="badge progress">Ongoing Refinements</span>
+                </div>
+                <h3>Noor Foods – Order Management API</h3>
+                <p>
+                  A structured backend service built for managing food products, customer orders, and role-based
+                  administrative control with persistent PostgreSQL storage.
+                </p>
+                <ul class="clean-list">
+                  <li><strong>FastAPI backend:</strong> Typed RESTful endpoints with request/response validation.</li>
+                  <li><strong>PostgreSQL database:</strong> Relational schema integration for users, products, and orders.</li>
+                  <li><strong>Product &amp; order management:</strong> End-to-end CRUD and order lifecycle tracking.</li>
+                  <li><strong>User &amp; administrator authentication:</strong> Secure login workflows and protected routes.</li>
+                  <li><strong>Role-based access control (RBAC):</strong> Distinct permissions for customers and administrators.</li>
+                </ul>
+                <div class="tag-row">
+                  <span class="tag">Python</span>
+                  <span class="tag">FastAPI</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">REST API</span>
+                  <span class="tag">Authentication</span>
+                  <span class="tag">RBAC</span>
+                </div>
+              </div>
+
+              <div class="project-links">
+                <a class="btn ghost sm" href="https://github.com/ranibanokiu" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+                <span class="badge neutral">Live API Demo: Not publicly deployed yet</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: Ancient Himalayan Luxury -->
+          <article class="project-card reveal" data-project-category="fullstack backend" data-preview-group="himalayan">
+            <div class="project-visual">
+              <div class="preview-bar">
+                <span class="preview-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <div class="preview-tabs">
+                  <button class="preview-tab active" type="button" data-preview-tab="storefront">Storefront</button>
+                  <button class="preview-tab" type="button" data-preview-tab="admin">Admin Dashboard</button>
+                </div>
+              </div>
+
+              <div class="preview-screen" data-preview-panel="storefront">
+                <div style="color: var(--lamp);">ANCIENT HIMALAYAN LUXURY · CATALOG</div>
+                <div class="store-mini-grid">
+                  <div class="store-tile">
+                    <strong>Himalayan Gemstones</strong>
+                    <span>DB-backed inventory · Detail view</span>
+                  </div>
+                  <div class="store-tile">
+                    <strong>Artisan Jewellery</strong>
+                    <span>Category filter · Add to cart</span>
+                  </div>
+                  <div class="store-tile">
+                    <strong>Luxury Handbags</strong>
+                    <span>Customer login · Checkout flow</span>
+                  </div>
+                  <div class="store-tile">
+                    <strong>Shopping Cart &amp; Orders</strong>
+                    <span>Persistent order tracking</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="preview-screen" data-preview-panel="admin" hidden>
+                <div style="color: var(--cyan); margin-bottom: 0.6rem;">// Admin Dashboard Architecture</div>
+                <div class="endpoint-row"><span class="method post">CRUD</span><span>Add / update gemstones, jewellery &amp; handbags</span></div>
+                <div class="endpoint-row"><span class="method get">VIEW</span><span>Customer orders &amp; fulfillment queue</span></div>
+                <div class="endpoint-row"><span class="method patch">AUTH</span><span>Separate Admin vs Customer sessions</span></div>
+                <div style="margin-top:0.55rem; color: var(--lamp);">Status: Active full-stack development</div>
+              </div>
+
+              <div class="preview-caption">Interactive UI &amp; Architecture Preview · Actual screenshots &amp; live storefront URL will be linked once published.</div>
+            </div>
+
+            <div class="project-body">
+              <div>
+                <div class="project-top-row">
+                  <span class="badge progress">In Active Development</span>
+                  <span class="badge learning">Full-Stack Architecture</span>
+                </div>
+                <h3>Ancient Himalayan Luxury – E-commerce Platform</h3>
+                <p>
+                  A full-stack e-commerce platform designed for luxury gemstones, jewellery, and handbags—combining
+                  curated storefront presentation with database-driven catalog and order management.
+                </p>
+                <ul class="clean-list">
+                  <li><strong>Luxury storefront domain:</strong> Dedicated catalog structure for gemstones, jewellery, and handbags.</li>
+                  <li><strong>Frontend &amp; backend architecture:</strong> Separation between client UI and API/database services.</li>
+                  <li><strong>Database-driven product management:</strong> Dynamic inventory backed by relational tables.</li>
+                  <li><strong>Customer &amp; administrator login:</strong> Distinct authentication paths for shoppers and store managers.</li>
+                  <li><strong>Shopping cart, orders &amp; admin dashboard:</strong> Structured order workflows currently being refined toward full production readiness.</li>
+                </ul>
+                <div class="tag-row">
+                  <span class="tag">HTML / CSS / JS</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">FastAPI</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">E-Commerce</span>
+                  <span class="tag">Admin Dashboard</span>
+                </div>
+              </div>
+
+              <div class="project-links">
+                <a class="btn ghost sm" href="https://github.com/ranibanokiu" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+                <span class="badge neutral">Live Demo: Under active development</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: AI Agent & MCP Integration Lab -->
+          <article class="project-card reveal" data-project-category="ai" data-preview-group="mcplab">
+            <div class="project-visual">
+              <div class="preview-bar">
+                <span class="preview-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span style="color: var(--cyan);">MCP · Agentic R&amp;D</span>
+              </div>
+              <div class="preview-screen">
+                <div style="color: var(--cyan); margin-bottom: 0.6rem;">// Experimental Agentic Workbench</div>
+                <div>• Prompt &amp; tokenization experiments</div>
+                <div>• MCP server tool-schema discovery</div>
+                <div>• Firecrawl web-to-markdown evaluation</div>
+                <div>• Connecting LLM tool calls to FastAPI + PostgreSQL</div>
+                <div style="margin-top:0.75rem; color: var(--lamp);">Honest status: Learning &amp; testing — no untested integration claimed complete.</div>
+              </div>
+              <div class="preview-caption">Ongoing technical exploration documented transparently.</div>
+            </div>
+
+            <div class="project-body">
+              <div>
+                <div class="project-top-row">
+                  <span class="badge learning">Active Learning &amp; Prototyping</span>
+                </div>
+                <h3>AI Agent &amp; MCP Tool-Connectivity Experiments</h3>
+                <p>
+                  Hands-on engineering prototypes exploring how LLMs interact reliably with external tools,
+                  MCP servers, Firecrawl data extraction, and custom FastAPI/PostgreSQL backends.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">MCP</span>
+                  <span class="tag">AI Agents</span>
+                  <span class="tag">Firecrawl (Exploring)</span>
+                  <span class="tag">Tool Calling</span>
+                  <span class="tag">Prompt Engineering</span>
+                </div>
+              </div>
+              <div class="project-links">
+                <a class="btn cyan sm" href="#ai-tech">Inspect Architecture Diagram ↑</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         09. LABORATORY SKILLS
+    =========================== -->
+    <section id="lab-skills" class="band alt">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">09 · Laboratory Skills</span>
+          <h2>Plant Sciences &amp; analytical laboratory foundations.</h2>
+          <p class="sec-lede">
+            Practical scientific training across botanical, pathological, soil, and molecular research domains—providing
+            authentic domain depth for both PhD research and scientific AI/engineering collaborations.
+          </p>
+        </div>
+
+        <div class="grid-3 reveal">
+          <div class="card">
+            <h3>Botany &amp; Plant Physiology</h3>
+            <ul class="clean-list">
+              <li>Plant morphological identification &amp; specimen documentation</li>
+              <li>Growth, stress-response, and environmental observation</li>
+              <li>Experimental trial setup and controlled measurement</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Plant Pathology &amp; Soil Science</h3>
+            <ul class="clean-list">
+              <li>Disease symptom assessment &amp; plant health screening</li>
+              <li>Soil sampling, preparation, and plant–soil interaction study</li>
+              <li>Agro-ecological field observation &amp; climate-resilience context</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Molecular Biology &amp; Data Rigor</h3>
+            <ul class="clean-list">
+              <li>Foundational molecular biology laboratory workflows</li>
+              <li>Structured experimental logging &amp; reproducible records</li>
+              <li>Scientific literature review, data organization &amp; reporting</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         10. CERTIFICATIONS
+    =========================== -->
+    <section id="certifications" class="band">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">10 · Certifications</span>
+          <h2>Verified training &amp; continuous technical growth.</h2>
+          <p class="sec-lede">
+            Structured training bridging engineering execution with scientific research credentials.
+          </p>
+        </div>
+
+        <div class="grid-2 reveal">
+          <article class="card">
+            <span class="badge implemented">Completed / Active Program</span>
+            <h3 style="margin-top:0.7rem;">Forward Deployed Engineering Course</h3>
+            <p>
+              Practical training in Forward Deployed Engineering, backend API development (FastAPI &amp; PostgreSQL),
+              AI agent concepts, tool integration, and real-world software delivery.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge neutral">CV Sync Ready</span>
+            <h3 style="margin-top:0.7rem;">Academic &amp; Scientific Certifications</h3>
+            <p>
+              Additional university workshops, laboratory trainings, and technical certificates from my
+              official CV can be listed here with issuing organization and verification links.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         11. PHD & RESEARCH INTERESTS
+    =========================== -->
+    <section id="phd" class="band alt">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">11 · PhD &amp; Research Interests</span>
+          <h2>Prepared for international PhD programs, fellowships &amp; interdisciplinary labs.</h2>
+          <p class="sec-lede">
+            I am interested in doctoral research and international collaborations that combine biological science
+            with computational tools, data pipelines, and AI—particularly in climate-resilient plant systems.
+          </p>
+        </div>
+
+        <div class="grid-2 reveal">
+          <div class="card">
+            <h3>Core Doctoral Research Themes</h3>
+            <ul class="clean-list">
+              <li><strong>Climate-Resilient Agriculture:</strong> Understanding crop and native plant adaptation to abiotic and climatic stressors, including mountain and Himalayan ecosystems.</li>
+              <li><strong>Plant Pathology &amp; Crop Protection:</strong> Investigating host–pathogen interactions and data-assisted early stress/disease detection.</li>
+              <li><strong>Soil Science &amp; Plant–Microbe Systems:</strong> Exploring soil health, nutrient resilience, and sustainable agro-ecosystems.</li>
+              <li><strong>Molecular Biology &amp; AI-Assisted Research:</strong> Integrating molecular plant science with structured databases, APIs, and intelligent analytical tools.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>What I Bring to a Research Group</h3>
+            <p>
+              Modern plant and agricultural research increasingly depends on both laboratory rigor and
+              software capability. My dual profile as a <strong>Plant Scientist</strong> and
+              <strong>Forward Deployed Engineer</strong> allows me to bridge experimental biology with
+              clean data engineering, Python tooling, and reproducible digital workflows.
+            </p>
+            <div class="tag-row">
+              <span class="tag">International PhD Applications</span>
+              <span class="tag">Research Fellowships</span>
+              <span class="tag">Scholarships</span>
+              <span class="tag">Cross-Disciplinary Labs</span>
+            </div>
+            <div style="margin-top: 1.25rem;">
+              <a class="btn solid sm" href="cv.html">Review Academic &amp; FDE CV →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         12. CONTACT
+    =========================== -->
+    <section id="contact" class="band">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">12 · Contact</span>
+          <h2>Let’s connect on engineering, AI, or scientific research.</h2>
+          <p class="sec-lede">
+            Open to Forward Deployed Engineer roles, AI &amp; software engineering opportunities, international PhD
+            positions, research collaborations, and academic scholarships.
+          </p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div>
+            <p>
+              Whether you are hiring for an engineering team building practical AI/software solutions, or leading a
+              research group seeking an interdisciplinary PhD candidate in Plant Sciences and AI-enabled agriculture,
+              I would be glad to hear from you.
+            </p>
+
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:ranibano.kiu@gmail.com">
+                  <span class="label">Email</span>
+                  <span class="val">ranibano.kiu@gmail.com ↗</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/ranibanokiu" target="_blank" rel="noopener noreferrer">
+                  <span class="label">GitHub</span>
+                  <span class="val">github.com/ranibanokiu ↗</span>
+                </a>
+              </li>
+              <li>
+                <a href="cv.html">
+                  <span class="label">Downloadable CV</span>
+                  <span class="val">Rani Bano — FDE &amp; Research CV →</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Netlify Forms Ready Contact Form -->
+          <div class="card">
+            <h3>Send a Direct Message</h3>
+            <form id="contact-form" class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="contact">
+              <p class="sr-only">
+                <label>Don’t fill this out if you’re human: <input name="bot-field"></label>
+              </p>
+
+              <div class="field">
+                <label for="c-name">Your Name</label>
+                <input id="c-name" name="name" type="text" required placeholder="Dr. / Hiring Manager / Collaborator">
+              </div>
+
+              <div class="field">
+                <label for="c-email">Email Address</label>
+                <input id="c-email" name="email" type="email" required placeholder="you@organization.org">
+              </div>
+
+              <div class="field">
+                <label for="c-topic">Opportunity Type</label>
+                <select id="c-topic" name="topic">
+                  <option value="Forward Deployed Engineer / AI Role">Forward Deployed Engineer / AI Role</option>
+                  <option value="Software & API Engineering">Software &amp; API Engineering</option>
+                  <option value="International PhD / Scholarship">International PhD / Scholarship</option>
+                  <option value="Scientific Research Collaboration">Scientific Research Collaboration</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="c-message">Message</label>
+                <textarea id="c-message" name="message" required placeholder="Share details about the role, project, or research opportunity..."></textarea>
+              </div>
+
+              <button class="btn solid" type="submit">Send Message</button>
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>© 2026 <strong>Rani Bano</strong> · Forward Deployed Engineer | Plant Scientist | AI &amp; Technology Professional | Researcher</div>
+      <div style="display:flex; gap:1.2rem; flex-wrap:wrap;">
+        <a href="#home">Back to Top ↑</a>
+        <a href="cv.html">Download CV</a>
+        <a href="https://github.com/ranibanokiu" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="hero3d.js"></script>
+  <script src="main.js" defer></script>
 </body>
 </html>
