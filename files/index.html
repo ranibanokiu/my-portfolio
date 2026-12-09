@@ -385,126 +385,92 @@
           </div>
         </div>
 
-        <!-- Honest Technology & Tool Matrix -->
-        <div class="filter-bar reveal">
-          <div>
-            <h3 style="font-family: var(--serif); font-size: 1.75rem; margin: 0 0 0.2rem;">Technologies &amp; Honest Experience Map</h3>
-            <p style="font-size: 0.9rem; color: var(--mute); margin: 0;">
-              Transparent distinction between tools implemented in projects and technologies actively being learned and deepened.
-            </p>
-          </div>
-          <div class="filter-pills" role="group" aria-label="Filter technologies by proficiency stage">
-            <button class="filter-pill active" type="button" data-tech-filter="all">All (13)</button>
-            <button class="filter-pill" type="button" data-tech-filter="implemented">Implemented in Projects (8)</button>
-            <button class="filter-pill" type="button" data-tech-filter="learning">Currently Learning &amp; Building (5)</button>
-          </div>
-        </div>
-
-        <div class="tech-matrix reveal">
-          <!-- Implemented in Projects -->
-          <div class="tech-item" data-tech-status="implemented">
-            <div class="tech-item-top">
-              <span class="tech-name">Python</span>
-              <span class="badge implemented">Implemented</span>
+        <!-- Honest Technology & Tool Map (Single Unified Card) -->
+        <div class="tech-single-card reveal">
+          <div class="filter-bar" style="margin-bottom: 0;">
+            <div>
+              <h3 style="font-family: var(--serif); font-size: 1.7rem; margin: 0 0 0.2rem;">Technologies &amp; Honest Experience Map</h3>
+              <p style="font-size: 0.9rem; color: var(--mute); margin: 0;">
+                Transparent distinction between tools implemented in projects and technologies actively being learned.
+              </p>
             </div>
-            <p class="tech-desc">Core backend development language used for APIs, data handling, and scripting.</p>
+            <div class="filter-pills" role="group" aria-label="Filter technologies by proficiency stage">
+              <button class="filter-pill active" type="button" data-tech-filter="all">All (13)</button>
+              <button class="filter-pill" type="button" data-tech-filter="implemented">Implemented (8)</button>
+              <button class="filter-pill" type="button" data-tech-filter="learning">Currently Learning (5)</button>
+            </div>
           </div>
 
-          <div class="tech-item" data-tech-status="implemented">
-            <div class="tech-item-top">
-              <span class="tech-name">FastAPI</span>
-              <span class="badge implemented">Implemented</span>
+          <div class="tech-groups">
+            <div class="tech-group" data-tech-group="implemented">
+              <div class="tech-group-head">
+                <h4>Implemented in Projects</h4>
+                <span class="badge implemented">8 Skills</span>
+              </div>
+              <ul class="tech-list">
+                <li class="tech-row" data-tech-status="implemented">
+                  <span class="tech-name">Python</span>
+                  <p class="tech-desc">Core backend development language used for APIs, data handling, and scripting.</p>
+                </li>
+                <li class="tech-row" data-tech-status="implemented">
+                  <span class="tech-name">FastAPI</span>
+                  <p class="tech-desc">Built backend REST APIs with schema validation, authentication, and RBAC routes.</p>
+                </li>
+                <li class="tech-row" data-tech-status="implemented">
+                  <span class="tech-name">REST APIs</span>
+                  <p class="tech-desc">Designed structured HTTP endpoints for products, orders, authentication, and admin flows.</p>
+                </li>
+                <li class="tech-row" data-tech-status="implemented">
+                  <span class="tech-name">SQL &amp; PostgreSQL</span>
+                  <p class="tech-desc">Relational data modeling, queries, and persistent storage for e-commerce and order systems.</p>
+                </li>
+                <li class="tech-row" data-tech-status="implemented">
+                  <span class="tech-name">Database Integration</span>
+                  <p class="tech-desc">Connected FastAPI backends and application logic directly to PostgreSQL databases.</p>
+                </li>
+                <li class="tech-row" data-tech-status="implemented">
+                  <span class="tech-name">HTML, CSS &amp; JavaScript</span>
+                  <p class="tech-desc">Responsive web interfaces, e-commerce storefront layouts, and interactive client logic.</p>
+                </li>
+                <li class="tech-row" data-tech-status="implemented">
+                  <span class="tech-name">Git &amp; GitHub</span>
+                  <p class="tech-desc">Version control, branching, repository management, and Git-connected Netlify deployment.</p>
+                </li>
+                <li class="tech-row" data-tech-status="implemented">
+                  <span class="tech-name">Prompt Engineering</span>
+                  <p class="tech-desc">Structured prompting for AI-assisted development, specification refinement, and LLM tasks.</p>
+                </li>
+              </ul>
             </div>
-            <p class="tech-desc">Built backend REST APIs with schema validation, authentication, and RBAC routes.</p>
-          </div>
 
-          <div class="tech-item" data-tech-status="implemented">
-            <div class="tech-item-top">
-              <span class="tech-name">REST APIs</span>
-              <span class="badge implemented">Implemented</span>
+            <div class="tech-group" data-tech-group="learning">
+              <div class="tech-group-head">
+                <h4>Currently Learning &amp; Building</h4>
+                <span class="badge learning">5 Skills</span>
+              </div>
+              <ul class="tech-list">
+                <li class="tech-row" data-tech-status="learning">
+                  <span class="tech-name">Docker</span>
+                  <p class="tech-desc">Learning containerization workflows for reproducible local and deployment environments.</p>
+                </li>
+                <li class="tech-row" data-tech-status="learning">
+                  <span class="tech-name">AI Agents</span>
+                  <p class="tech-desc">Studying multi-step agentic design patterns, orchestration, and reliability guardrails.</p>
+                </li>
+                <li class="tech-row" data-tech-status="learning">
+                  <span class="tech-name">LLM Integrations</span>
+                  <p class="tech-desc">Building practical fluency in integrating LLM APIs into backend services and workflows.</p>
+                </li>
+                <li class="tech-row" data-tech-status="learning">
+                  <span class="tech-name">Tool Calling</span>
+                  <p class="tech-desc">Learning structured function/tool calling so models interact safely with APIs and databases.</p>
+                </li>
+                <li class="tech-row" data-tech-status="learning">
+                  <span class="tech-name">Tokenization</span>
+                  <p class="tech-desc">Studying how LLMs tokenize text, manage context budgets, and optimize prompt efficiency.</p>
+                </li>
+              </ul>
             </div>
-            <p class="tech-desc">Designed structured HTTP endpoints for products, orders, authentication, and admin flows.</p>
-          </div>
-
-          <div class="tech-item" data-tech-status="implemented">
-            <div class="tech-item-top">
-              <span class="tech-name">SQL &amp; PostgreSQL</span>
-              <span class="badge implemented">Implemented</span>
-            </div>
-            <p class="tech-desc">Relational data modeling, queries, and persistent storage for order and e-commerce systems.</p>
-          </div>
-
-          <div class="tech-item" data-tech-status="implemented">
-            <div class="tech-item-top">
-              <span class="tech-name">Database Integration</span>
-              <span class="badge implemented">Implemented</span>
-            </div>
-            <p class="tech-desc">Connected FastAPI backends and application logic directly to PostgreSQL databases.</p>
-          </div>
-
-          <div class="tech-item" data-tech-status="implemented">
-            <div class="tech-item-top">
-              <span class="tech-name">HTML, CSS &amp; JavaScript</span>
-              <span class="badge implemented">Implemented</span>
-            </div>
-            <p class="tech-desc">Responsive web interfaces, e-commerce storefront layouts, and interactive client logic.</p>
-          </div>
-
-          <div class="tech-item" data-tech-status="implemented">
-            <div class="tech-item-top">
-              <span class="tech-name">Git &amp; GitHub</span>
-              <span class="badge implemented">Implemented</span>
-            </div>
-            <p class="tech-desc">Version control, branching, repository management, and Git-connected Netlify deployment.</p>
-          </div>
-
-          <div class="tech-item" data-tech-status="implemented">
-            <div class="tech-item-top">
-              <span class="tech-name">Prompt Engineering</span>
-              <span class="badge implemented">Implemented</span>
-            </div>
-            <p class="tech-desc">Structured prompting for AI-assisted development, specification refinement, and LLM tasks.</p>
-          </div>
-
-          <!-- Currently Learning & Deepening -->
-          <div class="tech-item" data-tech-status="learning">
-            <div class="tech-item-top">
-              <span class="tech-name">Docker</span>
-              <span class="badge learning">Learning</span>
-            </div>
-            <p class="tech-desc">Learning containerization workflows for reproducible local and deployment environments.</p>
-          </div>
-
-          <div class="tech-item" data-tech-status="learning">
-            <div class="tech-item-top">
-              <span class="tech-name">AI Agents</span>
-              <span class="badge learning">Learning</span>
-            </div>
-            <p class="tech-desc">Studying multi-step agentic design patterns, orchestration, and reliability guardrails.</p>
-          </div>
-
-          <div class="tech-item" data-tech-status="learning">
-            <div class="tech-item-top">
-              <span class="tech-name">LLM Integrations</span>
-              <span class="badge learning">Learning</span>
-            </div>
-            <p class="tech-desc">Building practical fluency in integrating LLM APIs into backend services and workflows.</p>
-          </div>
-
-          <div class="tech-item" data-tech-status="learning">
-            <div class="tech-item-top">
-              <span class="tech-name">Tool Calling</span>
-              <span class="badge learning">Learning</span>
-            </div>
-            <p class="tech-desc">Learning structured function/tool calling so models interact safely with APIs and databases.</p>
-          </div>
-
-          <div class="tech-item" data-tech-status="learning">
-            <div class="tech-item-top">
-              <span class="tech-name">Tokenization</span>
-              <span class="badge learning">Learning</span>
-            </div>
-            <p class="tech-desc">Studying how LLMs tokenize text, manage context budgets, and optimize prompt efficiency.</p>
           </div>
         </div>
 

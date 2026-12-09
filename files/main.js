@@ -69,6 +69,7 @@
   // ==========================================================
   const techFilters = document.querySelectorAll('[data-tech-filter]');
   const techItems = document.querySelectorAll('[data-tech-status]');
+  const techGroups = document.querySelectorAll('[data-tech-group]');
 
   techFilters.forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -77,6 +78,10 @@
       techItems.forEach((item) => {
         const show = mode === 'all' || item.dataset.techStatus === mode;
         item.classList.toggle('hidden', !show);
+      });
+      techGroups.forEach((group) => {
+        const showGroup = mode === 'all' || group.dataset.techGroup === mode;
+        group.classList.toggle('hidden', !showGroup);
       });
     });
   });
