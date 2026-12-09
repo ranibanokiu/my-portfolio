@@ -1083,112 +1083,6 @@ p:last-child {
 }
 
 /* ===========================
-   AI AGENT & MCP ARCHITECTURE
-=========================== */
-.arch-shell {
-  background: linear-gradient(180deg, rgba(14, 32, 27, 0.92), rgba(7, 17, 14, 0.96));
-  border: 1px solid rgba(99, 199, 230, 0.26);
-  border-radius: var(--radius);
-  padding: 1.5rem;
-  margin-top: 2rem;
-}
-
-.arch-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1.2rem;
-}
-
-.arch-toolbar h3 {
-  font-family: var(--serif);
-  font-size: 1.55rem;
-  margin: 0;
-}
-
-.arch-canvas-wrap {
-  width: 100%;
-  overflow-x: auto;
-  padding-bottom: 0.4rem;
-}
-
-.arch-svg {
-  width: 100%;
-  min-width: 760px;
-  height: auto;
-  display: block;
-}
-
-.arch-node {
-  cursor: pointer;
-  transition: filter 0.2s ease;
-}
-
-.arch-node rect {
-  fill: #0d211b;
-  stroke: rgba(237, 232, 220, 0.24);
-  stroke-width: 1.5;
-  transition: stroke 0.2s ease, fill 0.2s ease;
-}
-
-.arch-node:hover rect,
-.arch-node.selected rect {
-  fill: #133128;
-  stroke: var(--lamp);
-  stroke-width: 2.2;
-}
-
-.arch-node.active-step rect {
-  fill: #14362d;
-  stroke: var(--cyan);
-  stroke-width: 2.5;
-  filter: drop-shadow(0 0 10px rgba(99, 199, 230, 0.45));
-}
-
-.arch-edge {
-  stroke: rgba(99, 199, 230, 0.35);
-  stroke-width: 2;
-  fill: none;
-  stroke-dasharray: 6 5;
-}
-
-.arch-edge.lit {
-  stroke: var(--cyan);
-  stroke-width: 2.8;
-  stroke-dasharray: none;
-}
-
-.arch-inspector {
-  margin-top: 1.25rem;
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-  gap: 1.2rem;
-  padding-top: 1.2rem;
-  border-top: 1px solid var(--border);
-}
-
-.arch-detail h4 {
-  font-family: var(--serif);
-  font-size: 1.35rem;
-  margin: 0.4rem 0 0.45rem;
-}
-
-.arch-trace {
-  background: #060e0c;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  padding: 0.95rem 1.05rem;
-  font-family: var(--mono);
-  font-size: 0.76rem;
-  line-height: 1.55;
-  color: #a9e3d0;
-  overflow-x: auto;
-  margin: 0;
-}
-
-/* ===========================
    PROJECTS SHOWCASE
 =========================== */
 .projects-stack {
@@ -1581,7 +1475,6 @@ footer {
   .hero-grid,
   .about-layout,
   .project-card,
-  .arch-inspector,
   .contact-grid {
     grid-template-columns: 1fr;
   }
