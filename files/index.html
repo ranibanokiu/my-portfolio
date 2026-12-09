@@ -858,217 +858,58 @@
     </section>
 
     <!-- ===========================
-         08. PROJECTS (INTERACTIVE PORTFOLIO)
+         08. PROJECTS (SINGLE MINIMAL CARD)
     =========================== -->
     <section id="projects" class="band">
       <div class="wrap">
         <div class="sec-head reveal">
           <span class="sec-kicker">08 · Projects</span>
-          <h2>AI &amp; Software Engineering Portfolio</h2>
+          <h2>Featured Software Project</h2>
           <p class="sec-lede">
-            Real engineering work built with Python, FastAPI, PostgreSQL, and web technologies—presented with
-            transparent development status and interactive system previews.
+            Full-stack e-commerce engineering combining responsive frontend design, Python FastAPI backend services, and PostgreSQL persistence.
           </p>
         </div>
 
-        <div class="filter-bar reveal">
-          <div class="filter-pills" role="group" aria-label="Filter projects by category">
-            <button class="filter-pill active" type="button" data-project-filter="all">All Projects</button>
-            <button class="filter-pill" type="button" data-project-filter="backend">Backend &amp; APIs</button>
-            <button class="filter-pill" type="button" data-project-filter="fullstack">Full-Stack E-Commerce</button>
-            <button class="filter-pill" type="button" data-project-filter="ai">AI &amp; MCP Lab</button>
+        <article class="project-single-card reveal">
+          <div class="project-single-head">
+            <div>
+              <p class="project-type">Premium E-commerce Website</p>
+              <h3>Ancient Himalayan Luxury</h3>
+            </div>
+            <span class="badge implemented">GitHub Verified</span>
           </div>
-        </div>
 
-        <div class="projects-stack">
-          <!-- PROJECT 1: Noor Foods -->
-          <article class="project-card reveal" data-project-category="backend" data-preview-group="noor">
-            <div class="project-visual">
-              <div class="preview-bar">
-                <span class="preview-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                <div class="preview-tabs">
-                  <button class="preview-tab active" type="button" data-preview-tab="endpoints">API Routes</button>
-                  <button class="preview-tab" type="button" data-preview-tab="schema">DB Schema</button>
-                </div>
-              </div>
-
-              <div class="preview-screen" data-preview-panel="endpoints">
-                <div style="color: var(--lamp); margin-bottom: 0.65rem;">// Noor Foods · FastAPI Endpoints</div>
-                <div class="endpoint-row"><span class="method post">POST</span><span>/auth/register &amp; /auth/login</span></div>
-                <div class="endpoint-row"><span class="method get">GET</span><span>/products · Catalog listing</span></div>
-                <div class="endpoint-row"><span class="method post">POST</span><span>/products · Admin role required</span></div>
-                <div class="endpoint-row"><span class="method post">POST</span><span>/orders · Authenticated user order</span></div>
-                <div class="endpoint-row"><span class="method patch">PATCH</span><span>/orders/{id}/status · Admin RBAC</span></div>
-              </div>
-
-              <div class="preview-screen" data-preview-panel="schema" hidden>
-                <div style="color: var(--cyan); margin-bottom: 0.65rem;">// PostgreSQL Relational Core</div>
-                <div>users (id, email, password_hash, role)</div>
-                <div>products (id, name, price, stock, active)</div>
-                <div>orders (id, user_id → users.id, status, total)</div>
-                <div>order_items (order_id, product_id, qty)</div>
-                <div style="margin-top:0.65rem; color: var(--leaf);">✓ Role-based access: customer | admin</div>
-              </div>
-
-              <div class="preview-caption">Interactive Architecture Preview · Screenshots &amp; live demo link can be attached upon public deployment.</div>
+          <div class="project-specs">
+            <div class="project-spec-box">
+              <div class="project-spec-label">Frontend</div>
+              <div class="project-spec-value">HTML, CSS, JavaScript</div>
             </div>
-
-            <div class="project-body">
-              <div>
-                <div class="project-top-row">
-                  <span class="badge implemented">Core Backend Implemented</span>
-                  <span class="badge progress">Ongoing Refinements</span>
-                </div>
-                <h3>Noor Foods – Order Management API</h3>
-                <p>
-                  A structured backend service built for managing food products, customer orders, and role-based
-                  administrative control with persistent PostgreSQL storage.
-                </p>
-                <ul class="clean-list">
-                  <li><strong>FastAPI backend:</strong> Typed RESTful endpoints with request/response validation.</li>
-                  <li><strong>PostgreSQL database:</strong> Relational schema integration for users, products, and orders.</li>
-                  <li><strong>Product &amp; order management:</strong> End-to-end CRUD and order lifecycle tracking.</li>
-                  <li><strong>User &amp; administrator authentication:</strong> Secure login workflows and protected routes.</li>
-                  <li><strong>Role-based access control (RBAC):</strong> Distinct permissions for customers and administrators.</li>
-                </ul>
-                <div class="tag-row">
-                  <span class="tag">Python</span>
-                  <span class="tag">FastAPI</span>
-                  <span class="tag">PostgreSQL</span>
-                  <span class="tag">REST API</span>
-                  <span class="tag">Authentication</span>
-                  <span class="tag">RBAC</span>
-                </div>
-              </div>
-
-              <div class="project-links">
-                <a class="btn ghost sm" href="https://github.com/ranibanokiu" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
-                <span class="badge neutral">Live API Demo: Not publicly deployed yet</span>
-              </div>
+            <div class="project-spec-box">
+              <div class="project-spec-label">Backend</div>
+              <div class="project-spec-value">Python FastAPI</div>
             </div>
-          </article>
-
-          <!-- PROJECT 2: Ancient Himalayan Luxury -->
-          <article class="project-card reveal" data-project-category="fullstack backend" data-preview-group="himalayan">
-            <div class="project-visual">
-              <div class="preview-bar">
-                <span class="preview-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                <div class="preview-tabs">
-                  <button class="preview-tab active" type="button" data-preview-tab="storefront">Storefront</button>
-                  <button class="preview-tab" type="button" data-preview-tab="admin">Admin Dashboard</button>
-                </div>
-              </div>
-
-              <div class="preview-screen" data-preview-panel="storefront">
-                <div style="color: var(--lamp);">ANCIENT HIMALAYAN LUXURY · CATALOG</div>
-                <div class="store-mini-grid">
-                  <div class="store-tile">
-                    <strong>Himalayan Gemstones</strong>
-                    <span>DB-backed inventory · Detail view</span>
-                  </div>
-                  <div class="store-tile">
-                    <strong>Artisan Jewellery</strong>
-                    <span>Category filter · Add to cart</span>
-                  </div>
-                  <div class="store-tile">
-                    <strong>Luxury Handbags</strong>
-                    <span>Customer login · Checkout flow</span>
-                  </div>
-                  <div class="store-tile">
-                    <strong>Shopping Cart &amp; Orders</strong>
-                    <span>Persistent order tracking</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="preview-screen" data-preview-panel="admin" hidden>
-                <div style="color: var(--cyan); margin-bottom: 0.6rem;">// Admin Dashboard Architecture</div>
-                <div class="endpoint-row"><span class="method post">CRUD</span><span>Add / update gemstones, jewellery &amp; handbags</span></div>
-                <div class="endpoint-row"><span class="method get">VIEW</span><span>Customer orders &amp; fulfillment queue</span></div>
-                <div class="endpoint-row"><span class="method patch">AUTH</span><span>Separate Admin vs Customer sessions</span></div>
-                <div style="margin-top:0.55rem; color: var(--lamp);">Status: Active full-stack development</div>
-              </div>
-
-              <div class="preview-caption">Interactive UI &amp; Architecture Preview · Actual screenshots &amp; live storefront URL will be linked once published.</div>
+            <div class="project-spec-box">
+              <div class="project-spec-label">Database</div>
+              <div class="project-spec-value">PostgreSQL</div>
             </div>
+          </div>
 
-            <div class="project-body">
-              <div>
-                <div class="project-top-row">
-                  <span class="badge progress">In Active Development</span>
-                  <span class="badge learning">Full-Stack Architecture</span>
-                </div>
-                <h3>Ancient Himalayan Luxury – E-commerce Platform</h3>
-                <p>
-                  A full-stack e-commerce platform designed for luxury gemstones, jewellery, and handbags—combining
-                  curated storefront presentation with database-driven catalog and order management.
-                </p>
-                <ul class="clean-list">
-                  <li><strong>Luxury storefront domain:</strong> Dedicated catalog structure for gemstones, jewellery, and handbags.</li>
-                  <li><strong>Frontend &amp; backend architecture:</strong> Separation between client UI and API/database services.</li>
-                  <li><strong>Database-driven product management:</strong> Dynamic inventory backed by relational tables.</li>
-                  <li><strong>Customer &amp; administrator login:</strong> Distinct authentication paths for shoppers and store managers.</li>
-                  <li><strong>Shopping cart, orders &amp; admin dashboard:</strong> Structured order workflows currently being refined toward full production readiness.</li>
-                </ul>
-                <div class="tag-row">
-                  <span class="tag">HTML / CSS / JS</span>
-                  <span class="tag">Python</span>
-                  <span class="tag">FastAPI</span>
-                  <span class="tag">PostgreSQL</span>
-                  <span class="tag">E-Commerce</span>
-                  <span class="tag">Admin Dashboard</span>
-                </div>
-              </div>
+          <div class="project-features-box">
+            <div class="project-spec-label">Main Features</div>
+            <p style="margin: 0; color: var(--bone);">
+              Admin and customer login, authentication, dashboard, shopping cart and order management.
+            </p>
+          </div>
 
-              <div class="project-links">
-                <a class="btn ghost sm" href="https://github.com/ranibanokiu" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
-                <span class="badge neutral">Live Demo: Under active development</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- PROJECT 3: AI Agent & MCP Integration Lab -->
-          <article class="project-card reveal" data-project-category="ai" data-preview-group="mcplab">
-            <div class="project-visual">
-              <div class="preview-bar">
-                <span class="preview-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                <span style="color: var(--cyan);">MCP · Agentic R&amp;D</span>
-              </div>
-              <div class="preview-screen">
-                <div style="color: var(--cyan); margin-bottom: 0.6rem;">// Experimental Agentic Workbench</div>
-                <div>• Prompt &amp; tokenization experiments</div>
-                <div>• MCP server tool-schema discovery</div>
-                <div>• Firecrawl web-to-markdown evaluation</div>
-                <div>• Connecting LLM tool calls to FastAPI + PostgreSQL</div>
-                <div style="margin-top:0.75rem; color: var(--lamp);">Honest status: Learning &amp; testing — no untested integration claimed complete.</div>
-              </div>
-              <div class="preview-caption">Ongoing technical exploration documented transparently.</div>
-            </div>
-
-            <div class="project-body">
-              <div>
-                <div class="project-top-row">
-                  <span class="badge learning">Active Learning &amp; Prototyping</span>
-                </div>
-                <h3>AI Agent &amp; MCP Tool-Connectivity Experiments</h3>
-                <p>
-                  Hands-on engineering prototypes exploring how LLMs interact reliably with external tools,
-                  MCP servers, Firecrawl data extraction, and custom FastAPI/PostgreSQL backends.
-                </p>
-                <div class="tag-row">
-                  <span class="tag">MCP</span>
-                  <span class="tag">AI Agents</span>
-                  <span class="tag">Firecrawl (Exploring)</span>
-                  <span class="tag">Tool Calling</span>
-                  <span class="tag">Prompt Engineering</span>
-                </div>
-              </div>
-              <div class="project-links">
-                <a class="btn cyan sm" href="#ai-tech">Inspect Architecture Diagram ↑</a>
-              </div>
-            </div>
-          </article>
-        </div>
+          <div class="project-links">
+            <a class="btn solid sm" href="https://github.com/ranibanokiu/Noor_project.git" target="_blank" rel="noopener noreferrer">
+              GitHub Repository ↗
+            </a>
+            <span style="font-family: var(--mono); font-size: 0.76rem; color: var(--mute);">
+              https://github.com/ranibanokiu/Noor_project.git
+            </span>
+          </div>
+        </article>
       </div>
     </section>
 
